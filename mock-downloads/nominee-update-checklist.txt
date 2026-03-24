@@ -1,0 +1,4 @@
+SahiRastha Mock Download: nominee-update-checklist.txt
+
+This is a placeholder checklist file for WordPress download card mapping.
+Replace this file with a final branded PDF or DOCX in production.
